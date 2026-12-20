@@ -421,6 +421,7 @@ El enriquecimiento ambiental no es un lujo, sino una necesidad para la salud fí
     date: "20 December 2026",
     category: "Gatos",
     slug: "enriquecimiento-ambiental-gatos-5-pilares",
+    image: "/images/blog/enriquecimiento-ambiental-gatos-fontfreda.jpg",
   },
 ];
 
