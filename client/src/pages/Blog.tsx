@@ -300,6 +300,128 @@ Un perro senior necesita una residencia canina que entienda su edad y su salud. 
     slug: "perro-senior-residencia-canina-cuidados",
     image: "/images/blog/perro-senior-labrador-prado-fontfreda.jpg",
   },
+  {
+    id: "13",
+    title: "Enriquecimiento ambiental para gatos: los 5 pilares del bienestar felino",
+    excerpt: "Un gato que vive en el interior necesita mucho más que comida y una bandeja de arena. Te contamos los cinco pilares del bienestar felino y cómo los aplicamos en Fontfreda.",
+    content: `# Enriquecimiento ambiental para gatos: los 5 pilares del bienestar felino
+
+En Fontfreda somos conscientes de que un gato que vive en el interior necesita mucho más que comida y una bandeja de arena. El enriquecimiento ambiental felino es el conjunto de medidas que optimizan su entorno para cubrir sus necesidades físicas y emocionales, previniendo estrés, aburrimiento y problemas de comportamiento. Por eso nuestra [residencia felina](/residencia-felina) está diseñada para que tu gato se sienta como en casa. Aquí te explicamos en qué consiste y cuáles son los cinco pilares del bienestar felino.
+
+## Qué es el enriquecimiento ambiental felino
+
+El enriquecimiento ambiental felino engloba todas aquellas modificaciones del entorno que añaden estímulos para mejorar el bienestar del gato, tanto a nivel físico como emocional, promoviendo comportamientos naturales como cazar, trepar, rascar, explorar y descansar.
+
+Un entorno pobre es una de las principales causas de estrés crónico en gatos indoor, que puede derivar en problemas de comportamiento y enfermedades asociadas. Por eso, cuando un gato se aloja en una residencia, el espacio debe estar pensado al detalle.
+
+## Los 5 pilares de un entorno felino saludable
+
+Las directrices de la AAFP (American Association of Feline Practitioners) e ISFM establecen cinco pilares para cubrir las necesidades ambientales del gato:
+
+1. **Lugar seguro:** el gato necesita un refugio donde sentirse protegido, a menudo en altura.
+2. **Recursos múltiples y separados:** comederos, bebederos, areneros y zonas de descanso en distintas ubicaciones.
+3. **Oportunidades de juego y comportamiento depredador:** juguetes, caza simulada y enriquecimiento alimentario.
+4. **Contacto social positivo y predecible:** interacciones respetuosas con humanos y otros animales.
+5. **Respeto por el sentido del olfato del gato:** evitar olores fuertes y respetar sus señales químicas.
+
+En Fontfreda aplicamos estos cinco pilares en el diseño de nuestro espacio felino, para que tu gato encuentre refugio, juego y tranquilidad durante su estancia.
+
+## Ejemplos prácticos de enriquecimiento en casa
+
+- **Rascadores de altura** y estanterías para trepar y observar desde arriba.
+- **Juguetes interactivos** y dispensadores de comida que simulen la caza.
+- **Areneros limpios**, separados de comida y agua, en número suficiente (una caja por gato más una extra).
+- **Escondites** en cajas o cuevas donde el gato pueda retirarse.
+- **Rutina estable**, ya que los gatos toleran mal los cambios bruscos.
+- **Rotación de juguetes** para mantener el interés y evitar el aburrimiento.
+
+## Enriquecimiento en una residencia felina
+
+Cuando un gato se aloja en una residencia felina, el enriquecimiento ambiental es todavía más importante, porque el animal cambia de territorio. Un buen centro felino debe ofrecer espacios diferenciados, zonas en altura, áreas de descanso separadas de la bandeja de arena y luz natural.
+
+La **residencia felina de Fontfreda** cuenta con un espacio de 180 m² totalmente adaptado a las necesidades de los gatos, donde pueden moverse libremente y sentirse como en casa. Antes del ingreso es útil preparar al gato siguiendo las recomendaciones de nuestro artículo [Preparar a tu gato para la residencia felina](/blog/preparar-gato-residencia).
+
+## Enriquecimiento alimentario para gatos
+
+El enriquecimiento alimentario consiste en hacer que la comida sea un reto mental y físico para el gato, imitando la caza natural. Algunas ideas:
+
+- Usar juguetes dispensadores (tipo Kong o pelotas con comida).
+- Esconder pequeñas porciones de comida por la casa para que el gato las busque.
+- Repartir la ración en varios comederos pequeños en distintas ubicaciones.
+- Utilizar comederos interactivos con niveles de dificultad.
+
+El enriquecimiento alimentario es especialmente útil en gatos con sobrepeso, porque ralentiza la ingesta y aumenta la actividad física.
+
+## Tipos de juguetes para gatos
+
+No todos los juguetes son iguales. Para cubrir las necesidades del gato, conviene combinar:
+
+- **Juguetes de presa:** cañas con plumas, ratones de peluche o juguetes con movimiento que simulan la caza.
+- **Juguetes mentales:** puzzles y dispensadores que requieren resolver un reto para obtener comida.
+- **Juguetes de arrastre y rascado:** rascadores, alfombras de rascado y túneles.
+- **Juguetes olfativos:** con hierba gatera o valeriana para estimular el olfato.
+
+La rotación periódica de juguetes mantiene el interés y evita el aburrimiento que conduce a problemas de comportamiento.
+
+## Cómo adaptar el hogar de un gato senior
+
+Los gatos mayores tienen necesidades específicas de enriquecimiento. Con la edad, pueden perder agilidad, visión o audición, por lo que conviene adaptar el entorno:
+
+- Facilitar el acceso a zonas en altura mediante rampas o escalones.
+- Ofrecer camas bajas y acolchadas, fáciles de entrar y salir.
+- Colocar areneros con bordes bajos para que entren sin esfuerzo.
+- Mantener la ubicación de recursos (comida, agua, arenero) estable.
+- Aumentar el número de bebederos y comederos para favorecer la hidratación.
+
+Un entorno adaptado al gato senior reduce el estrés y mejora su calidad de vida en la vejez.
+
+## Checklist de enriquecimiento para gatos indoor
+
+- Al menos un rascador alto y estable por gato.
+- Zonas en altura donde trepar y observar.
+- Un arenero por gato más uno extra, en ubicaciones separadas.
+- Comedero y bebedero separados entre sí y del arenero.
+- Escondites y cuevas para retirarse.
+- Sesiones de juego diario de 10-15 minutos con cañas o juguetes.
+- Rutina estable de comida y limpieza.
+
+## Errores frecuentes en el enriquecimiento felino
+
+- Tener un solo arenero para varios gatos.
+- Colocar la comida junto a la bandeja de arena.
+- No ofrecer zonas en altura.
+- Dejar los mismos juguetes siempre disponibles sin rotación.
+- Castigar al gato por marcar o arañar en lugar de ofrecerle alternativas.
+
+## Cuándo consultar a un profesional
+
+Si el gato presenta signos persistentes de estrés o cambios de comportamiento, conviene consultar con un veterinario o etólogo. Algunas señales que requieren atención profesional son la marcación con orina repetida, la agresividad, la pérdida de apetito o el lamido excesivo de las patas. Si además te preguntas cuánto tiempo puede estar solo tu gato, te lo explicamos en [Cuánto tiempo puedo dejar a mi gato solo](/blog/tiempo-gato-solo).
+
+## Preguntas frecuentes
+
+**¿Cuántos areneros debe tener un gato?**
+La regla general es un arenero por gato más uno extra, en ubicaciones separadas.
+
+**¿Es el enriquecimiento ambiental importante si el gato sale a la calle?**
+Sí, aunque el gato tenga acceso al exterior, conviene ofrecerle recursos seguros y predecibles en casa.
+
+**¿Por qué mi gato está estresado en la residencia?**
+Los cambios de territorio son una fuente común de estrés felino. Una residencia con espacio amplio, zonas en altura y rutina estable ayuda a reducirlo. En Fontfreda lo sabemos y por eso nuestro espacio felino está diseñado para minimizar el estrés.
+
+**¿Qué juguetes son mejores para un gato?**
+Los que simulan la caza (cañas, juguetes con movimiento) y los dispensadores de comida son especialmente útiles para cubrir su instinto depredador.
+
+## Conclusión
+
+El enriquecimiento ambiental no es un lujo, sino una necesidad para la salud física y emocional del gato. Aplicar los cinco pilares en casa y elegir una residencia felina que respete estos principios garantiza un bienestar mucho mayor para tu mascota. En Fontfreda cuidamos cada detalle de nuestro espacio felino de 180 m² para que tu gato se sienta como en casa. Si necesitas alojar a tu gato, **[reserva tu plaza en la residencia felina de Fontfreda](/contacto)**.
+
+---
+*Aviso: las pautas de comportamiento son orientativas. Ante signos de estrés o enfermedad, consulta con tu veterinario.*`,
+    author: "Mkt Web 360",
+    date: "20 December 2026",
+    category: "Gatos",
+    slug: "enriquecimiento-ambiental-gatos-5-pilares",
+  },
 ];
 
 export { blogPosts };
